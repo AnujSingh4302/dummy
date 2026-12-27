@@ -1,0 +1,12 @@
+[
+  {
+    "exam": "UPSC CSE",
+    "year": 2024,
+    "subject": "Polity",
+    "question": "Paste the exact question text here.",
+    "options": ["Option A", "Option B", "Option C", "Option D"],
+    "answerIndex": 0,
+    "explanation": "Add a reviewed explanation and cite the source used to verify the answer.",
+    "verified": false
+  }
+]
