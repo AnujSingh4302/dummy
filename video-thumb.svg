@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">UPSC Resolve video placeholder</title>
+  <rect width="640" height="360" fill="#232736"/>
+  <path d="M0 280 210 105l130 123 106-92 194 176v48H0z" fill="#171a25"/>
+  <circle cx="320" cy="170" r="52" fill="#d5f06c"/>
+  <path d="m307 143 42 27-42 27z" fill="#171a25"/>
+  <text x="320" y="310" text-anchor="middle" fill="#fffdf8" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">UPSC RESOLVE</text>
+</svg>

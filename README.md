@@ -1,6 +1,6 @@
 # UPSC Resolve — Website & Student Desk (presentation build)
 
-A responsive, animated website rebuild based on the publicly visible UPSC Resolve website, with a separate interactive student workspace. This is a static-site package: upload the folder contents to a static host such as GitHub Pages, Cloudflare Pages, Netlify or Vercel.
+A responsive, animated website rebuild based on the publicly visible UPSC Resolve website, with a separate interactive student workspace. The static site files are at the repository root so GitHub Pages can serve the site directly.
 
 ## Included pages and sections
 
@@ -30,20 +30,22 @@ Open **Student desk** from the site navigation or the hero CTA.
 
 ## Run locally
 
-1. Extract the ZIP.
-2. Open `index.html` in a modern browser. For best results, use a local server:
+1. Open this repository's `index.html` in a modern browser. For best results, run a local server from the repository root:
 
-   **Windows PowerShell** (from the extracted folder):
-   ```powershell
-   py -m http.server 8000
+   ```sh
+   python -m http.server 8000
    ```
    Then open `http://localhost:8000`.
 
-3. No build step, npm install, database or API key is needed for this presentation build.
+2. No build step, npm install, database or API key is needed for this presentation build.
+
+## Check question imports
+
+Run `node --test tests/*.test.cjs` to verify CSV/question-review handling and study-dashboard calculations.
 
 ## Deploy
 
-Upload the contents of this folder to a GitHub repository. Enable GitHub Pages from the repository's Settings → Pages, or connect the repository to Cloudflare Pages / Netlify / Vercel. Use the repository root as the publish directory. The site is plain HTML, CSS and JavaScript; no build command is required.
+GitHub Pages is configured to publish the `main` branch from the repository root. In Settings → Pages, keep the deployment source set to **Deploy from a branch**, select `main` and `/(root)`, and save. The site is plain HTML, CSS and JavaScript; no build command is required. Other static hosts should also use the repository root as the publish directory.
 
 ## Importing a verified question bank
 
@@ -51,7 +53,7 @@ The student desk → **Admin content** section accepts a JSON array or CSV.
 
 - CSV template: `question-bank-template.csv`
 - JSON template: `question-bank-template.json`
-- Required question fields: `question`, `options` (exactly four strings), `answerIndex` (0–3). Recommended fields: `exam`, `year`, `subject`, `explanation`, `verified`.
+- Required question fields: `question`, `options` (exactly four non-empty strings), `answerIndex` (0–3). For a verified entry, also provide `exam`, `year`, `paper`, `subject`, `sourceUrl`, `verifiedBy` and `reviewedAt` (ISO date).
 - The PYQ explorer only displays questions marked `verified: true`.
 - Review every question, option and answer key before marking it verified. Do not upload copyrighted coaching content unless the site owner has the necessary rights.
 
@@ -65,7 +67,8 @@ This package is a **functional front-end presentation build**, not a complete mu
 - The current-affairs area is a note-taking journal, not an automatically updated news feed.
 - AI answer evaluation, AI tutoring, smart recommendations, secure user accounts, cloud database, payments, email notifications, real multiplayer battles, shared leaderboards and mentor-side dashboards require backend services and API integrations. They are not represented as live features here.
 - Course catalogue details, prices, claims, contact details and mentor information were taken from the publicly accessible UPSC Resolve site during preparation. They can change. The owner should confirm them before publishing.
-- Logo, font files, YouTube thumbnails and the hero photo are loaded from their respective external providers; an internet connection is required for those assets. Replace the generic hero stock photo with owner-approved photography for a final brand launch.
+- The site uses local logo and video-placeholder artwork and system-font fallbacks, so its layout does not depend on third-party image or font hosts. Course purchases, social links and video playback still require an internet connection.
+- The mentor quote and testimonial carousel intentionally show `dummy` until exact wording is supplied and approved. No student testimonials are invented.
 
 ## Brand and source notes
 

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+  <title id="title">UPSC Resolve</title>
+  <circle cx="48" cy="48" r="48" fill="#171a25"/>
+  <path d="M25 25v29c0 12 7 19 18 19 8 0 13-4 16-10v9h12V25H58v27c0 7-4 11-10 11-7 0-10-4-10-11V25z" fill="#d5f06c"/>
+</svg>
